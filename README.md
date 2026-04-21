@@ -9,6 +9,12 @@ Department of Electrical and Computer Engineering
 # octree-division
 Octree spatial division
 
+> **Status:** Personal / university coursework archive — **not actively maintained**. Dependencies and tooling may be outdated.
+
+## How to run
+
+Build with a **C** compiler supporting **OpenMP** and **pthreads** (e.g. `gcc` with `-fopenmp -pthread`). Edit source constants for `N` points and bucket size `S` as described under **Input**, then compile and run the chosen variant (OpenMP vs pthreads) per the project layout.
+
 ## Algorithm
 Given an array with dimentions Nx3 and a natural number S, the algorithm attempts the division of the 3D space using an octree into structures that contain the total space information. The algorithm was first introduced in 1980 by Donald Meagher at Rensellaer University of New York and was used in Computer Graphics, representation and processing of three-dimentional objects.
 
